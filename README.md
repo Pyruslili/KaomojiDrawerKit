@@ -103,4 +103,4 @@ Apps cannot modify Apple's built-in kaomoji list. A keyboard extension is possib
 
 ## License
 
-MIT. The three included SVG icons are original project artwork and are covered by the same license.
+MITNC-1.0. The three included SVG icons are original project artwork and are covered by the same license.
